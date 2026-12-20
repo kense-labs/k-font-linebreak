@@ -1,6 +1,6 @@
 # k-font-linebreak
 
-K1287 · 换行机会计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1287 · 换行机会计算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 UAX #14 文本换行机会计算器，识别空格、连字符与强制换行符并统计软/硬断点数量。
 
@@ -11,7 +11,7 @@ UAX #14 文本换行机会计算器，识别空格、连字符与强制换行符
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_linebreak;`：
 
 ```sh
-k add kense-labs/k-font-linebreak --version "^0.1.0"
+k add kense-labs/k-font-linebreak --version "^0.1.1"
 k lock
 k audit
 ```
