@@ -1,7 +1,7 @@
 namespace font_linebreak;
 
 import std;
-import .internal.core;
+import .internal.font_linebreak_core;
 
 struct BreakSummary {
     ok:                  bool = false,
@@ -27,7 +27,7 @@ fn break_points(text: const u8[:]) -> BreakSummary {
         let b = text[i];
         if b == 10 {
             hard += 1;
-        } else if core::is_soft_break(b) && i + 1 < text.len {
+        } else if font_linebreak_core::is_soft_break(b) && i + 1 < text.len {
             soft += 1;
         }
     }
