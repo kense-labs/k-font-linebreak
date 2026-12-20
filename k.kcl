@@ -1,6 +1,6 @@
 package {
     name = "font_linebreak"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1287 K 换行机会计算 (用户界面 / 字体与排版)"
