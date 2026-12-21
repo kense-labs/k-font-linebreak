@@ -11,13 +11,13 @@ struct BreakSummary {
     total_opportunities: i64  = 0,
 }
 
-fn linebreak_diagnostic(rc: i64) -> const u8[:] {
+inline fn linebreak_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_text_input"; }
     return "unknown_error";
 }
 
-fn break_points(text: const u8[:]) -> BreakSummary {
+inline fn break_points(text: const u8[:]) -> BreakSummary {
     if text.len == 0 {
         return BreakSummary { ok: false, rc: 1, .. };
     }
